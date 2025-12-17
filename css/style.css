@@ -1,0 +1,698 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+body { 
+    max-width: 1920px;
+    background-color: #F5F7FA;
+    font-family: "Inter", sans-serif;
+    position: relative;
+}
+
+/* nav - header блок */
+header, nav {
+  position: relative; 
+}
+
+.flex {
+    display: flex;
+}
+
+.header { 
+    justify-content: space-around;
+    display: flex;
+    align-items: center;
+    background-color: white;
+    height: 100px;
+    border: #B1B1B1;
+    z-index: 3;
+}
+
+
+.right-blocks { 
+    display: flex;
+    align-items: center;
+    gap: 35px;
+}
+
+
+.left-block { 
+    font-size: 28px;
+    font-weight: 700;
+}
+
+input { 
+    background-color: #F5F7FA;
+    border-radius: 40px;
+    padding-left: 25px;
+    border: none;
+    width: 255px;
+    height: 50px;
+}
+
+::placeholder {
+  color: #8BA3CB;
+}
+
+.nav { 
+    width: 250px;
+    height: 100;
+    background-color: white;
+    z-index: 4;
+    top: 31px;
+    position: fixed;
+    height: 1000px;
+}
+
+
+.logo-bank { 
+    text-align: center;
+}
+
+.ul-nav
+{
+    list-style: none;
+    margin-top: 65px;
+    border-left: #1814F3 2px;
+    align-items: center;
+}
+
+.ul-nav a { 
+    padding-left: 26px;
+    font-size: 16px;
+    font-weight: 700;
+    color: #B1B1B1;
+    align-items: center;
+    text-decoration: none;
+}
+
+.ul-nav a:hover { 
+    color: #1814F3;
+}
+
+
+.ul-nav li { 
+    align-items: center;
+    display: flex;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+.ul-nav img { 
+    padding-left: 38px;
+}
+
+.ul-nav li:hover { 
+    border-left: 4px solid #1814F3;
+}
+
+.color { 
+    color: #2D60FF;
+}
+
+.block-to-1page { 
+    display: flex;
+}
+
+.main-1page-content { 
+    padding-left: 450px;
+    padding-top: 24px;
+    flex-wrap: wrap;
+}
+
+
+.text-card { 
+    display: flex;
+    justify-content: space-between;
+    width: 730px;
+    font-size: 22px;
+    font-weight: 600;
+    color: #343C6A;
+}
+
+.card1 { 
+    background-image: url(../img/card11.png);
+    height:235px;
+    background-repeat: no-repeat;
+    width:100%;
+    
+}
+
+.card2 { 
+    background-image: url(../img/card22.png); 
+    background-repeat: no-repeat;
+    height:235px;
+    width:100%;
+    margin-left: 30px;
+}
+
+.card-block { 
+    display: flex;
+    width: 730px;
+    padding-top: 21px;
+}
+
+
+.balance { 
+    padding-left: 26px;
+    padding-top: 24px;
+}
+
+.card-balance { 
+    font-size: 25px;
+    font-size: 900;
+}
+
+.name-user { 
+    padding-top: 33px;
+    padding-left: 26px;
+}
+
+.id-user { 
+    padding-top: 33px;
+    padding-left: 67px;
+}
+
+.main-1page-content { 
+    display: flex;
+}
+
+
+.recent-transaction {
+    padding-left: 30px;
+}
+
+/* Добавьте этот селектор */
+.text-in-block {
+    flex-grow: 1; /* Позволяет блоку растягиваться и прижимать цену вправо */
+}
+
+.text-recent { 
+    font-size: 22px;
+    font-weight: 600;
+    color: #343C6A;
+}
+
+.deposit-block { 
+    width: 350px;
+    height: 235px;
+    background-color: white;
+    margin-top: 20px;
+    border-radius: 40px;
+}
+
+.content-deposit-block { 
+    padding: 25px;
+}
+
+
+.deposit-from-my-card { 
+    display: flex;
+    align-items: center;
+    gap: 17px;
+    padding-bottom: 10px;
+}
+
+.style-p-deposit { 
+    font-weight: 700;
+}
+
+.style-p-deposit-data { 
+    color: #718EBF;
+}
+
+.price-deposit { 
+    font-weight: 600;
+    color: green;
+    text-align: right;
+}
+
+.Weekly-Activity { 
+    margin-top: 24px;
+}
+
+
+.wicley-title { 
+    font-size: 22px;
+    font-weight: 600;
+    color: #343C6A;
+    margin-bottom: 18px ;
+}
+
+.Expense-Statistics { 
+    padding-left: 30px;
+}
+
+.title-ExpenseS { 
+    color:#343C6A;
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 20px;
+    margin-top: 24px;
+}
+
+.title-qouk { 
+    margin-top: 24px;
+    color:#343C6A;
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.ceo-block { 
+    background-color: white;
+    width:445px;
+    border-radius: 40px;
+}
+
+.people-ceo { 
+    display: flex;
+    padding-top: 35px;
+    padding-left: 25px;
+    text-align: center;
+    gap: 33px;
+}
+
+
+.people-ceo p { 
+    padding-top: 10px;
+}
+
+
+.Write-Amount { 
+    color: #718EBF;
+    font-size: 16px ;
+    font-weight: 200;
+    padding-top: 45px;
+    padding-left: 25px;
+    display: flex;
+    align-items: center;
+    gap: 27px;
+    padding-bottom: 35px ;
+}
+
+.balance-history { 
+    align-items: center;
+    margin-top: 25px;
+    margin-left: 30px;
+}
+
+.title-balance { 
+    color:#343C6A;
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.grey-text { 
+    color: #718EBF;
+    font-size: 15px;
+}
+
+
+.send { 
+    background-color: #EDF1F7;
+    height: 50px;
+    border-radius: 50px;
+    display: flex;
+    align-items: center;
+    padding-left: 30px;
+}
+
+.fake-button { 
+    background-color: #1814F3;
+    width: 125px;
+    height: 50px;
+    border-radius: 50px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-left: 57px;
+    color: white;
+    cursor: pointer;
+}
+
+
+
+/*  2 PAGE */ 
+
+.My-exp { 
+    margin-left: 30px;
+    width: 350px;
+}
+
+.title-my-exp { 
+    color:#343C6A;
+    font-size: 22px;
+    font-weight: 700;
+    padding-bottom: 20px;
+}
+
+
+.main-2page-content { 
+    padding-left: 450px;
+    padding-top: 24px;
+    flex-wrap: wrap;
+}
+
+.main-content-page2-1-block { 
+    display: flex;
+}
+
+.title-Recent-Tran { 
+    color:#343C6A;
+    font-size: 22px;
+    font-weight: 700;
+    padding-bottom: 27px;
+    margin-top: 24px;
+}
+
+.nav-Recent-Tran ul { 
+    display: flex;
+    list-style: none;
+    gap: 82px;
+    padding-bottom: 5px;
+    border-bottom: 1px solid #EBEEF2;
+}
+
+.nav-Recent-Tran a { 
+    color: #718EBF;
+    font-size: 16px;
+    font-weight: 700;
+    align-items: center;
+    text-decoration: none;
+    padding-bottom: 5px;
+}
+
+.nav-Recent-Tran a:hover { 
+    color: #1814F3;
+    border-bottom: 3px solid #1814F3; 
+}
+
+
+
+.stock-block { 
+    margin-top: 25px;
+    width: 1110px;
+    height: 397px;
+    background-color: white;
+}
+
+
+.transaction-list {
+    border-radius: 25px;
+    padding: 30px;
+    margin-top: 25px;
+    width: 1110px;
+    height: 397px;
+    background-color: white;
+}
+
+
+/* ТАБЛИЦА */
+
+/* Стилизация строки заголовка */
+.header-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 0px 10px 15px 10px;
+    color: #a0a0a0;
+    font-weight: 500;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.transaction-list { 
+    margin-bottom: 10px;
+}
+
+
+/* Стилизация самого списка (убираем стандартные маркеры и отступы) */
+.transaction-list ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    
+}
+
+/* Стилизация отдельного элемента списка (строки транзакции) */
+.transaction-list li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 10px;
+    border-bottom: 1px solid #f0f0f0;
+    color: #333333;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.id { 
+    padding-left: 5px;
+}
+
+.amount-green { 
+    color: green;
+    font-weight: 600;
+}
+.amount-red { 
+    color: red;
+    font-weight: 600;
+}
+
+
+/* Распределение ширины колонок (приблизительное, может потребовать точной настройки) */
+.header-row > span,
+.transaction-list li > div {
+    flex: 1;
+}
+
+
+/* Выравнивание по правому краю для Receipt */
+.header-row > span:last-child,
+.transaction-list li .receipt {
+    flex: 0.6;
+}
+
+
+
+/* Стилизация ссылок "Download" как кнопок */
+.transaction-list li .receipt a {
+    color: #1814F3;
+    padding: 8px 16px;
+    border-radius: 20px;
+    text-decoration: none;
+    font-size: 14px;
+    display: inline-block;
+}
+
+.receipt { 
+    border: solid 1px #1814F3;
+    border-radius: 50px;
+}
+
+.transaction-list li .description {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.footer-nav { 
+    padding-top: 30px;
+    padding-bottom: 50px;
+}
+
+.arrow-footer { 
+    display: flex;
+    justify-content: end;
+    gap: 20px;
+    align-items: center; 
+}
+
+.num { 
+    display: flex;
+    gap: 10px;
+}
+
+.num p { 
+    font-weight: 600;
+    color: #1814F3;
+    padding: 8px 12px;
+    border-radius: 10px;
+    background-color: transparent; 
+    cursor: pointer;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+
+.num p:hover,
+.num p.active-page { 
+    color: white;
+    background-color: #1814F3;
+}
+
+
+/* PAGE 3 */ 
+
+
+
+.my-balancy { 
+    display: flex;
+    gap: 30px;
+}
+
+
+
+.block-balance { 
+    background-color: white;
+    width: 255px;
+    border-radius: 25px;
+    display: flex;
+}
+
+.block-balance img { 
+    padding-top: 25px;
+    padding-left: 36px;
+    padding-bottom: 25px;
+}
+
+.text-in-block { 
+    color: #718EBF;
+    font-size: 16px;
+
+}
+
+.cash-in-block { 
+    color: 232323;
+    font-size: 25px ; 
+    font-weight: 600;
+    padding-top: 7px;
+}
+
+
+.text-content { 
+    padding-top: 32px;
+    padding-left: 15px;
+}
+
+
+
+.title-LT { 
+    color:#343C6A;
+    font-size: 22px;
+    font-weight: 700;
+    padding-bottom: 20px;
+}
+
+.content-block-LT {
+    background-color: white;
+    width: 730px;
+    border-radius: 25px;
+    padding-bottom: 25px;
+    padding-top: 20px ;
+}
+
+
+.content-in-block-LT-other {
+    padding-bottom: 10px; 
+    padding-left:25px;
+    padding-right: 25px;
+    align-items: center;
+    gap: 25px;
+    display: grid;
+    grid-template-columns: auto 2fr 1fr 1fr 1fr auto;
+}
+
+
+.text-card-3page { 
+    display: flex;
+    gap: 175px;
+    color:#343C6A;
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.my-card-3page { 
+    padding-left: 30px;
+}
+
+.flex-3page-2block { 
+    display: flex;
+    margin-top: 23px;
+}
+
+
+
+.Debit-and-Credit-Over { 
+    margin-top: 24px;
+}
+
+.title-Deb-Cre-Ove { 
+    color:#343C6A;
+    font-size: 22px;
+    font-weight: 700;
+    padding-bottom: 20px;
+}
+
+.Invoices-Sent { 
+ margin-top: 24px;
+ padding-left: 30px ;
+}
+
+.title-I-S { 
+    color:#343C6A;
+    font-size: 22px;
+    font-weight: 700;
+    padding-bottom: 20px;
+}
+
+.block-I-S { 
+    background-color: white;
+    width: 350px;
+    height: 364px;
+    border-radius: 25px;
+}
+
+.content-I-S {
+    padding-top: 30px;
+    padding-bottom: 30px;
+    
+}
+ 
+
+.content-in-block-IS { 
+    padding-bottom: 21px; 
+    display: flex;
+    align-items: center;
+    gap:20px;
+    padding-left: 25px;
+}
+
+
+.color-grey { 
+    color: #B1B1B1;
+    font-size: 16px;
+}
+
+.color-grey-blue { 
+    color: #718EBF;
+    font-size: 15px;
+}
+
+
+.price-IS { 
+    font-size: 16px;
+    color: #718EBF;
+    padding-left: 60px;
+}
+
+.card3 { 
+    background-image: url(../img/card3.png); 
+    background-repeat: no-repeat;
+    height:235px;
+    width:100%;
+    
+}
+

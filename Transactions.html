@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transactions</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <!-- HEADER-->
+
+ <div class="header flex">
+        <div class="left-block">Transactions</div>
+
+        <div class="right-blocks flex">
+
+            <div class="form">
+                <form action="/search" method="get" >
+                    <input type="search" name="q" placeholder="Search for something" required>
+                </form>
+            </div>
+
+            <div class="block"><img src="./img/setting.png" alt="setting"></div>
+            <div class="block"><img src="./img/submit.png" alt="notification"></div>
+            <div class="block"><img src="./img/profile.png" alt="profile"></div>
+
+        </div>
+    </div>
+
+
+    <!-- NAV - BLOCK -->
+
+    <div class="nav">
+            <div class="logo-bank">
+                <img src="./img/Logo.png" alt="">
+            </div>
+
+            <ul class="ul-nav">
+                <li class="padding"><img src="./img/home 2.png"><a href="./index.html">Dashboard</a></li>
+                <li class="padding"><img src="./img/17-transfer.png"><a href="./Transactions.html">Transactions</a></li>
+                <li class="padding"><img src="./img/user 3 1.png"><a href="./Accounts.html">Accounts</a></li>
+                <li class="padding"><img src="./img/economic-investment 1.png"><a href="#">Investments</a></li>
+                <li class="padding"><img src="./img/credit-card 1.png"><a href="#">Credit Cards</a></li>
+                <li class="padding"><img src="./img/loan 1.png"><a href="#">Loans</a></li>
+                <li class="padding"><img src="./img/service 1.png"><a href="#">Services</a></li>
+                <li class="padding"><img src="./img/econometrics 1.png"><a href="#">My Privileges</a></li>
+                <li class="padding"><img src="./img/settings solid 1.png"><a href="#">Setting</a></li>
+            </ul>
+        </div>
+
+    <!-- MAIN --> 
+
+    <div class="main-2page-content">
+        <div class="main-content-page2-1-block">
+            <div class="my-card">
+
+                <div class="text-card flex">
+                    <p>My Cards</p>
+                    <p>See All</p>
+                </div>
+
+                <div class="card-block flex">
+
+                    <div class="card1">
+
+                        <div class="balance">
+                            <p style="color: white;">Balance</p>
+                            <p class="card-balance" style="color: white;">$5,756</p>
+                        </div>
+
+                        <div class="flex">
+                            <div class="name-user">
+                                <p style="font-size:12px; color:#718EBF;">CARD HOLDER</p>
+                                <p style="color: white;">Eddy Cusuma</p>
+                            </div>
+
+                            <div class="id-user">
+                                <p style="font-size:12px; color:#718EBF;">VALID THRU</p>
+                                <p style="color: white;">12/22</p>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <div class="card2">
+
+                        <div class="balance">
+                            <p>Balance</p>
+                            <p class="card-balance">$5,756</p>
+                        </div>
+
+                        <div class="flex">
+                            <div class="name-user">
+                                <p style="font-size:12px; color:#718EBF;">CARD HOLDER</p>
+                                <p>Eddy Cusuma</p>
+                            </div>
+
+                            <div class="id-user">
+                                <p style="font-size:12px; color:#718EBF;">VALID THRU</p>
+                                <p>12/22</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="My-exp">
+                <div class="title-my-exp">My Expense</div>
+                <div class="img-my-exp"><img src="./img/graphics4.png" alt=""></div>
+            </div>
+            
+    </div>
+        
+
+
+    <div class="Recent-Transaction">
+        <div class="title-Recent-Tran"><p>Recent Transactions</p></div>
+        <div class="nav-Recent-Tran">
+            <ul>
+                <li><a href="#">All Transactions</a></li>
+                <li><a href="#">Income</a></li>
+                <li><a href="#">Expense</a></li>
+            </ul>
+        </div>
+
+
+
+
+    <div class="transaction-list">
+        <!-- Заголовок списка (его тоже придется стилизовать как строку) -->
+        <div class="header-row">
+            <span>Description</span>
+            <span>Transaction ID</span>
+            <span>Type</span>
+            <span>Card</span>
+            <span>Date</span>
+            <span>Amount</span>
+            <span>Receipt</span>
+        </div>
+
+        <!-- Основной список транзакций -->
+        <ul>
+            <li>
+                <div class="description"><img src="./img/arrowUP.png" alt="">  Spotify Subscription</div>
+                <div class="id">#12548796</div>
+                <div class="type">Shopping</div>
+                <div class="card">1234 ****</div>
+                <div class="date">28 Jan, 12.30 AM</div>
+                <div class="amount-red">-$2,500</div>
+                <div class="receipt"><a href="#">Download</a></div>
+            </li>
+            <!-- Добавьте остальные транзакции как новые li элементы -->
+            <li>
+                <div class="description"><img src="./img/arrowdown.png" alt=""> Freepik Sales</div>
+                <div class="id">#12548796</div>
+                <div class="type">Transfer</div>
+                <div class="card">1234 ****</div>
+                <div class="date">25 Jan, 10.40 PM</div>
+                <div class="amount-green">+$750</div>
+                <div class="receipt"><a href="#">Download</a></div>
+            </li>
+            <li>
+                <div class="description"><img src="./img/arrowdown.png" alt="">Mobile Service</div>
+                <div class="id">#12548796</div>
+                <div class="type">Transfer</div>
+                <div class="card">1234 ****</div>
+                <div class="date">25 Jan, 10.40 PM</div>
+                <div class="amount-red">+$150</div>
+                <div class="receipt"><a href="#">Download</a></div>
+            </li>
+            <li>
+                <div class="description"><img src="./img/arrowdown.png" alt="">Wilson</div>
+                <div class="id">#12548796</div>
+                <div class="type">Service</div>
+                <div class="card">1234 ****</div>
+                <div class="date">20 Jan, 10.40 PM</div>
+                <div class="amount-red">-$1050</div>
+                <div class="receipt"><a href="#">Download</a></div>
+            </li>
+            <li>
+                <div class="description"><img src="./img/arrowdown.png" alt="">Emilly</div>
+                <div class="id">#12548796</div>
+                <div class="type">Transfer</div>
+                <div class="card">1234 ****</div>
+                <div class="date">14 Jan, 10.40 PM</div>
+                <div class="amount-green">+$840</div>
+                <div class="receipt"><a href="#">Download</a></div>
+            </li>
+        </ul>
+
+            <div class="footer-nav">
+            <div class="arrow-footer">
+                <img src="./img/arrow-left.png" alt="">
+                    <div class="num">
+                        <p>1</p>
+                        <p>2</p>
+                        <p>3</p>
+                        <p>4</p>
+                    </div>
+                <img src="./img/arrow-right.png" alt="">
+            </div>
+        </div>
+
+    </div>
+
+
+       
+   
+
+        </div>
+
+
+
+    </div>
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
+</html>
